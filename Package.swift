@@ -20,14 +20,14 @@ let package = Package(
         ),
         .package(
             url: "https://github.com/Vungle/VungleAdsSDK-SwiftPackageManager.git",
-            exact: "7.7.8"
+            exact: "7.8.1"
         ),
     ],
     targets: [
         .binaryTarget(
             name: "CloudXVungleAdapter",
-            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-vungle/releases/download/binary/7070800.0.0/CloudXVungleAdapter.xcframework.zip",
-            checksum: "4e5e31b8f7b4166427dcf969d6c7d76b23856129b2133c215d8ed5618c55b2f2"
+            url: "https://github.com/cloudx-io/cloudx-ios-swift-package-adapter-vungle/releases/download/binary/7080100.0.0/CloudXVungleAdapter.xcframework.zip",
+            checksum: "fb522c3444f2246f85b71314f157e648d96f19cbb41ab1e9a73492561aa68960"
         ),
         .target(
             name: "CloudXVungleAdapterPackage",
